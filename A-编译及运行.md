@@ -51,6 +51,8 @@ npm run dev
 
 ![ARGO登录页面](https://github.com/zhyea/argo/blob/main/doc/images/01.png?raw=true "ARGO登录页面")
 
+初始管理员用户名和密码是：** admin / admin **
 
+输入用户名和密码完成登录。
 
 
