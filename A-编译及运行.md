@@ -1,8 +1,7 @@
-# 编译运行
 
 编译及运行的步骤如下：
 
-1. 获取源码
+# 1. 获取源码
 
 获取源码指令如下：
 
@@ -13,7 +12,7 @@ mv argo-0.0.1-alpha argo
 cd argo
 ```
 
-2. 后端部署
+# 2. 后端部署
 
 argo项目依赖 MySQL 数据数据库。
 
@@ -36,8 +35,21 @@ mvn clean package
 java -jar argo-server.jar
 ```
 
-3. 前端部署
+# 3. 前端部署
 
+在 argo-front 目录下执行如下指令启动argo前端：
+
+```shell
+npm run dev
+```
+
+# 4. 登录系统
+
+启动完成argo前端后，A在浏览器中输入地址：http://127.0.0.1:8092
+
+之后就可以看到登录页面：
+
+![ARGO登录页面](https://github.com/zhyea/argo/blob/main/doc/images/01.png?raw=true "ARGO登录页面")
 
 
 
